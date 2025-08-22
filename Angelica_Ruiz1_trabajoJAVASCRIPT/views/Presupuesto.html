@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Presupuesto</title>
+    <link rel="stylesheet" href="../css/lightbox.css">
+    <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+    <header>
+        <h2 class="logo">Panther</h2>
+        <nav id="menu">
+            <a href="../index.html">Inicio</a>
+            <a href="./Galeria.html">Modelos</a>
+            <a href="./Presupuesto.html" class="active">Presupuesto</a>
+            <a href="./Contacto.html">Contacto</a>
+            
+        </nav>
+    </header>
+    <main>
+        <section>
+          <div class="hero presupuesto" >
+                <h1> Solicita tu Presupuesto</h1>
+
+            </div>
+        </section>
+        <!-- datos personales -->
+        <section>
+            <h2>Ingresa tus datos y te contactaremos</h2>
+            <div class="formulario-presupuesto">
+                <form id="formulario" name="formulario" method="post">
+                    <fieldset>
+                        <legend>Datos Personales</legend>
+                        <div class="campo">
+                            <label for="nombre">Nombre:</label>
+                            <input type="text" id="nombre" name="nombre" placeholder="Escriba su nombre" required>
+                        </div>
+                        <div class="campo">
+                            <label for="apellido">Apellido:</label>
+                            <input type="text" id="apellido" name="apellido" placeholder="Escriba su apellido" required>
+                        </div>
+                        <div class="campo">   
+                            <label for="telefono">Teléfono:</label>
+                            <input type="tel" id="telefono" name="telefono" placeholder="Escriba su teléfono" required>
+                        </div>     
+                        <div class="campo">  
+                            <label for="email">Email:</label>
+                            <input type="email" id="email" name="email" placeholder="Escriba su email" required>
+                        </div>    
+                    </fieldset>
+                    
+                    <!-- presupuesto -->                    
+                    <fieldset>
+                        <legend>Presupuesto</legend>
+                        <label for="producto">Selecciona un producto:</label>
+                        <select name="producto" id="producto">
+                            <option value="">--Selecciona un Modelo--</option>
+                            <option value="Suv - 40.000">Suv - 40.000 €</option>
+                            <option value="Furgoneta - 30.000">Furgoneta - 30.000 €</option>
+                            <option value="camion - 50.000">Camión - 50.000 €</option>
+                        </select> <br><br>
+
+                        <label for="plazo">Plazo en meses (1-4):</label>
+                        <input type="number" id="plazo" name="plazo" min="1" max="4" required><br><br>
+
+                        <h5>Elija los extras para el producto:</h5><br>
+                        <input type="checkbox" class="extra" id="GPS" name="GPS" value="100">
+                        <label for="GPS">GPS</label><br>
+
+                        <input type="checkbox" class="extra" id="tapiceria" name="tapiceria" value="500 €">
+                        <label for="tapiceria">Tapicería de lujo</label><br>     
+
+                        <input type="checkbox" class="extra" id="seguro" name="seguro" value="200 €">
+                        <label for="seguro">Seguro</label><br>
+
+                        <label for="presupuestoFinal">Presupuesto estimado:</label>
+                        <input type="text" id="presupuestoFinal" name="presupuestoFinal" readonly><br>
+
+                    </fieldset>
+
+                    <!-- politicas --> 
+                    <fieldset>
+                        <legend>Politicas</legend>
+                        <div class="campo">
+                            <label>He leido las politicas de privacidad</label>
+                            <input type="checkbox" id="politicas" name="politicas" required>
+                        </div>
+                        <div class="campo">
+                            <input type="submit" value="Enviar" id="enviar">
+                            <input type="reset" value="borrar" id="borrar">
+                        </div>
+                    </fieldset>
+                </form>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="pie">
+            <div class="iconos">
+                <h3>Siguenos!!</h3>
+                <a href="https://www.facebook.com/?locale=es_ES"><img src="../Imagenes/iconos/facebook.svg" alt="facebook"></a>
+                <a href="https://www.instagram.com/"><img src="../Imagenes/iconos/instagram.svg" alt=""></a>
+            </div>
+            <div class="direccion">
+                <h3>Direccion:</h3>
+                <p>C. del Azafrán, 24, Oficina 3B, Moncloa - Aravaca, 28023 Madrid</p>
+            </div>
+        </div>
+        <div class="avisoLegal">
+            <a href="../assets/Aviso-legal.pdf">Aviso Legal</a>
+        </div>
+
+        <p>&copy; 2023 Panther. Todos los derechos reservados.</p>
+    </footer>
+    <script src="../javascript/js/validacion.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    
+</body>
+</html>
